@@ -4,12 +4,6 @@
 - 🥇 Specialist of Design System
 - 🌱 Studying Kotlin Multiplatform
 - ⚡ Fun fact: Saxophonist player
-
- <div>
-  <a href="https://github.com/BrunnoBird">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BrunnoBird&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunnoBird&layout=compact&langs_count=7&theme=dracula"/>
-</div>
   
 <div style="display: inline_block"><br>
    <img align="center" alt="Rafa-Android" height="30" width="40"
